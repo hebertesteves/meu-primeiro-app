@@ -1,0 +1,28 @@
+<p>Olá {{ name }} </p>
+
+<!-- Atributos Dinamicos
+<button id={{idButton}}></button>
+<button [attr.arial-label]="idButton"></button>
+<button [id]="idButton"></button>
+<button [attr.teste-do-video]="idButton"></button> 
+-->
+
+<button (click)="submit()">Clique</button>
+<!-- <button (click)="metodoQueNaoExiste()"></button> -->
+
+@if(deveMostrarTitulo) {
+    <h1>Meu Titulo</h1>
+} @else if (name == 'Hebert') {
+    <h1>Meu titulo para {{name}}</h1>
+} @else {
+    <h1>Não foi verdadeiro</h1>
+}
+
+@for(item of listItems; track item) {
+    <p>{{item}}</p>
+}
+
+
+<h1>
+    {{minhaProsDeFora}}
+</h1>
